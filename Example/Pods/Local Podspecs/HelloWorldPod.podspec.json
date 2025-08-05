@@ -1,0 +1,22 @@
+{
+  "name": "HelloWorldPod",
+  "version": "0.1.0",
+  "summary": "A short description of HelloWorldPod.",
+  "description": "TODO: Add long description of the pod here.",
+  "homepage": "https://github.com/129535887/HelloWorldPod",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "129535887": "trmviet0801@gmail.com"
+  },
+  "source": {
+    "git": "https://github.com/129535887/HelloWorldPod.git",
+    "tag": "0.1.0"
+  },
+  "platforms": {
+    "ios": "10.0"
+  },
+  "source_files": "HelloWorldPod/Classes/**/*"
+}
