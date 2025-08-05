@@ -1,0 +1,6 @@
+use_frameworks!
+target 'HelloWorldPod_Tests' do
+  pod 'HelloWorldPod', :path => '../'
+  
+  
+end
